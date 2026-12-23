@@ -7,6 +7,8 @@ name = "pare-frida-mcp"
 version = "0.1.0"
 description = "Frida dynamic-instrumentation MCP worker for PARE (Android v1)"
 requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 dependencies = [
     "frida>=17",
     "mcp>=1.27.0,<2",   # 2.0 renamed streamablehttp_client; agent_core targets 1.x

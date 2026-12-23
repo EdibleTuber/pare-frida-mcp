@@ -89,3 +89,9 @@ pytest tests/device/                       # real-device flows (auto-skip withou
   - `capture/` — per-session SQLite store with promoted hot-field columns + FTS5
   - `agent/` — TS source for the in-target Frida agent (compiled to `dist/agent.js`)
 - `docs/superpowers/` — design spec + implementation plan
+
+## License
+
+MIT. See [`LICENSE`](LICENSE). The bundled Frida agent includes
+third-party code under other licenses, listed in
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
